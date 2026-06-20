@@ -1,0 +1,379 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (1.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/karthi/ros2_ws/build/hexapod_pkg
+Built target ament_cmake_python_copy_hexapod_pkg
+running egg_info
+creating hexapod_pkg.egg-info
+writing hexapod_pkg.egg-info/PKG-INFO
+writing dependency_links to hexapod_pkg.egg-info/dependency_links.txt
+writing top-level names to hexapod_pkg.egg-info/top_level.txt
+writing manifest file 'hexapod_pkg.egg-info/SOURCES.txt'
+reading manifest file 'hexapod_pkg.egg-info/SOURCES.txt'
+writing manifest file 'hexapod_pkg.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_hexapod_pkg_egg
+-- Install configuration: ""
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/pythonpath.sh
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/pythonpath.dsv
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/master_monitor.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/balance_controller.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/test_pose_robot.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/follower_navigation_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/hand_gesture_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_gps.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ir_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_imu.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/command_listener_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_gps_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/README
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/config_topics_and_parameters.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_cmd_talker.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/web_camera_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/__init__.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/balance_controller.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/web_camera_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/config_topics_and_parameters.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_cmd_talker.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/test_pose_robot.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/master_monitor.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/follower_navigation_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/command_listener_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_gps.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_heading.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_imu.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_gps_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ir_node.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/__init__.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/hand_gesture_node.py'...
+Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py'...
+Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py'...
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/my_hexapod_controllers.yaml
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/gaz_ros2_ctl_use_sim.yaml
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/gz_bridge.yaml
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/empty.yaml
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/hexapod_robot_gazebo.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ultrasonic_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ros2_hexapod_control.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/imu_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/base_uttu.gazebo.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/lidar_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/magnetometer_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/legs_uttu.gazebo.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/camera_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/legs_uttu.urdf.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/gps_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/holder_pi_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ir_right_distance_sensor_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/base_uttu.urdf.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/hexapod_robot.urdf.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ir_left_distance_sensor_hexapod.xacro
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/navigation_to_target_real.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/social_robot_real.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/sensors_compute_real.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/dds_comunication.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/follower_real.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/swarm_follower_real.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/navigation_with_box_world.world
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/swarm_space.world
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/ball_tracker_world.world
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/empty.world
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_l_coll.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_r.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/holder_pi_uttu.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_l.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_l.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/connect_coll.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/body.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/body_coll.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/connect.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_r.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_l_coll.STL
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/hand_landmarker.task
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/pelotitas.pt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/cubitos.pt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/social_robot_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/sensors_compute_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/follower_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/rsp.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/swarm_follower_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/navigation_to_target_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/gazebo_hexapod_sim.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/read_sensors_rasberrypi.launch.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes/master_monitor.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes/balance_controller.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/test_pose_robot.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/follower_navigation_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes/hand_gesture_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_gps.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_ir_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_imu.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/command_listener_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_gps_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/README
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__/__init__.cpython-312.pyc
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__/testIMU.cpython-312.pyc
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__pycache__
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__pycache__/__init__.cpython-312.pyc
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/config_topics_and_parameters.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_cmd_talker.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes/web_camera_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/README.txt
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_cmd_talker.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_sensors_fast_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_sensors_reliable_listener.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/gz_ir_emulator.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/gz_hexapod_low_level_control.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_gps_to_local_xy.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_estimate_xy.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_ultrasonic_ranges.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/master_monitor.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/web_camera_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/cube_viewer_classic_vision.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/cube_viewer_yolo.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/ball_viewer_yolo_follower.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/ball_viewer_yolo_swarm.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/teleop_hexapod_sim.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/teleop_hexapod_real.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/target_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/follower_navigation_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/swarm_navigation_with_obstacle_avoidance.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/hand_gesture_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/config_topics_and_parameters.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/command_listener_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_gps.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_imu.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_magnetometer.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_heading.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_gps_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_BerryImu_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_ir_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_ultrasonic_node.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/balance_controller.py
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/package_run_dependencies/hexapod_pkg
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/parent_prefix_path/hexapod_pkg
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/ament_prefix_path.dsv
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/path.sh
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/path.dsv
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.bash
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.sh
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.zsh
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.dsv
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/package.dsv
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/packages/hexapod_pkg
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/cmake/hexapod_pkgConfig.cmake
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/cmake/hexapod_pkgConfig-version.cmake
+-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/package.xml

@@ -1,0 +1,11 @@
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/uninstall.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/hexapod_pkg_uninstall.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/ament_cmake_python_copy_hexapod_pkg.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/ament_cmake_python_build_hexapod_pkg_egg.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/test.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/edit_cache.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/rebuild_cache.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/list_install_components.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/install.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/install/local.dir
+/home/karthi/ros2_ws/build/hexapod_pkg/CMakeFiles/install/strip.dir

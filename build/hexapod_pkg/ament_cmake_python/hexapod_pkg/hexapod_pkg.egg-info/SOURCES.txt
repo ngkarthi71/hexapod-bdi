@@ -1,0 +1,7 @@
+setup.py
+hexapod_pkg/__init__.py
+hexapod_pkg/config_topics_and_parameters.py
+hexapod_pkg.egg-info/PKG-INFO
+hexapod_pkg.egg-info/SOURCES.txt
+hexapod_pkg.egg-info/dependency_links.txt
+hexapod_pkg.egg-info/top_level.txt

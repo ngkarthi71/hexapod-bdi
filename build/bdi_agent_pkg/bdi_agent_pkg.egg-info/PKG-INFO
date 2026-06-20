@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: bdi-agent-pkg
+Version: 0.0.0
+Summary: BDI Agent and Hardware Diagnostic Package
+Maintainer: karthi
+Maintainer-email: karthi@todo.todo
+License: Apache-2.0

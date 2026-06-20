@@ -1,0 +1,32 @@
+[1.525s] Invoking command in '/home/karthi/ros2_ws/src/bdi_agent_pkg': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data
+[1.878s] running egg_info
+[1.903s] writing ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/PKG-INFO
+[1.904s] writing dependency_links to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/dependency_links.txt
+[1.905s] writing entry points to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/entry_points.txt
+[1.906s] writing requirements to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/requires.txt
+[1.906s] writing top-level names to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/top_level.txt
+[1.959s] reading manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[1.961s] writing manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[1.961s] running build
+[1.961s] running build_py
+[1.963s] copying bdi_agent_pkg/simulation_reactive_agent.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+[1.964s] running install
+[1.974s] running install_lib
+[2.001s] copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/simulation_reactive_agent.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+[2.003s] byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/simulation_reactive_agent.py to simulation_reactive_agent.cpython-312.pyc
+[2.004s] running install_data
+[2.004s] running install_egg_info
+[2.032s] removing '/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[2.033s] Copying ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info
+[2.035s] running install_scripts
+[2.212s] Installing bdi_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.213s] Installing freenove_muscle script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.214s] Installing motion_controller script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.215s] Installing reactive_agent script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.216s] Installing simulation_reactive_agent script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.216s] Installing teleop_cmd_vel script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.217s] Installing teleop_keyboard script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.218s] Installing test_hardware script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.219s] Installing ultrasonic_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.221s] writing list of installed files to '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log'
+[2.300s] Invoked command in '/home/karthi/ros2_ws/src/bdi_agent_pkg' returned '0': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data

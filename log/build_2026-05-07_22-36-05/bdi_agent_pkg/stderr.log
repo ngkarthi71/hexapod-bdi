@@ -1,0 +1,5 @@
+  File "/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/freenove_muscle.py", line 154
+    elif command = 'rotate_left':
+         ^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+

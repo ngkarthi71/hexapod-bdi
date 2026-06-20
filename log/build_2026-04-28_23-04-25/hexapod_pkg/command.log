@@ -1,0 +1,6 @@
+Invoking command in '/home/karthi/ros2_ws/build/hexapod_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/karthi/ros2_ws/src/hexapod_pkg -DCMAKE_INSTALL_PREFIX=/home/karthi/ros2_ws/install/hexapod_pkg
+Invoked command in '/home/karthi/ros2_ws/build/hexapod_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/karthi/ros2_ws/src/hexapod_pkg -DCMAKE_INSTALL_PREFIX=/home/karthi/ros2_ws/install/hexapod_pkg
+Invoking command in '/home/karthi/ros2_ws/build/hexapod_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/karthi/ros2_ws/build/hexapod_pkg -- -j4 -l4
+Invoked command in '/home/karthi/ros2_ws/build/hexapod_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/karthi/ros2_ws/build/hexapod_pkg -- -j4 -l4
+Invoking command in '/home/karthi/ros2_ws/build/hexapod_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/karthi/ros2_ws/build/hexapod_pkg
+Invoked command in '/home/karthi/ros2_ws/build/hexapod_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/karthi/ros2_ws/build/hexapod_pkg

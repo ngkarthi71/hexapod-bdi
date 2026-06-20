@@ -1,0 +1,10 @@
+[console_scripts]
+bdi_node = bdi_agent_pkg.bdi_agent:main
+freenove_muscle = bdi_agent_pkg.freenove_muscle:main
+motion_controller = bdi_agent_pkg.motion_controller:main
+reactive_agent = bdi_agent_pkg.reactive_agent:main
+simulation_reactive_agent = bdi_agent_pkg.simulation_reactive_agent:main
+teleop_cmd_vel = bdi_agent_pkg.teleop_cmd_vel:main
+teleop_keyboard = bdi_agent_pkg.teleop_keyboard:main
+test_hardware = bdi_agent_pkg.hardware_tester:main
+ultrasonic_node = bdi_agent_pkg.ultrasonic_node:main

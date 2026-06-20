@@ -1,0 +1,8 @@
+source;share/hexapod_pkg/hook/cmake_prefix_path.dsv
+source;share/hexapod_pkg/hook/cmake_prefix_path.sh
+source;share/hexapod_pkg/hook/pythonpath.dsv
+source;share/hexapod_pkg/hook/pythonpath.sh
+source;share/hexapod_pkg/local_setup.bash
+source;share/hexapod_pkg/local_setup.dsv
+source;share/hexapod_pkg/local_setup.sh
+source;share/hexapod_pkg/local_setup.zsh

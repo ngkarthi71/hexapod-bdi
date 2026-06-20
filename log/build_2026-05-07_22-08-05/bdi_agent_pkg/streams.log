@@ -1,0 +1,33 @@
+[1.565s] Invoking command in '/home/karthi/ros2_ws/src/bdi_agent_pkg': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data
+[1.921s] running egg_info
+[1.946s] writing ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/PKG-INFO
+[1.947s] writing dependency_links to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/dependency_links.txt
+[1.948s] writing entry points to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/entry_points.txt
+[1.948s] writing requirements to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/requires.txt
+[1.949s] writing top-level names to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/top_level.txt
+[2.002s] reading manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[2.004s] writing manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[2.004s] running build
+[2.004s] running build_py
+[2.005s] copying bdi_agent_pkg/simple_robot.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+[2.006s] copying bdi_agent_pkg/freenove_muscle.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+[2.006s] copying bdi_agent_pkg/teleop_keyboard.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+[2.007s] running install
+[2.016s] running install_lib
+[2.044s] copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/simple_robot.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+[2.044s] copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/freenove_muscle.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+[2.044s] copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/teleop_keyboard.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+[2.045s] byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/simple_robot.py to simple_robot.cpython-312.pyc
+[2.046s] byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/freenove_muscle.py to freenove_muscle.cpython-312.pyc
+[2.047s] byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/teleop_keyboard.py to teleop_keyboard.cpython-312.pyc
+[2.048s] running install_data
+[2.049s] running install_egg_info
+[2.078s] removing '/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[2.078s] Copying ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info
+[2.080s] running install_scripts
+[2.260s] Installing bdi_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.261s] Installing freenove_muscle script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.261s] Installing teleop_keyboard script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.262s] Installing test_hardware script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[2.263s] writing list of installed files to '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log'
+[2.353s] Invoked command in '/home/karthi/ros2_ws/src/bdi_agent_pkg' returned '0': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data

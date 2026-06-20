@@ -1,0 +1,31 @@
+running egg_info
+writing ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/requires.txt
+writing top-level names to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/top_level.txt
+reading manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying bdi_agent_pkg/simple_robot.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+copying bdi_agent_pkg/freenove_muscle.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+copying bdi_agent_pkg/teleop_keyboard.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+running install
+running install_lib
+copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/simple_robot.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/freenove_muscle.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/teleop_keyboard.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/simple_robot.py to simple_robot.cpython-312.pyc
+byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/freenove_muscle.py to freenove_muscle.cpython-312.pyc
+byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/teleop_keyboard.py to teleop_keyboard.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing bdi_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+Installing freenove_muscle script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+Installing teleop_keyboard script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+Installing test_hardware script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+writing list of installed files to '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log'

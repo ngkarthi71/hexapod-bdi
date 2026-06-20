@@ -1,0 +1,458 @@
+[0.000000] (-) TimerEvent: {}
+[0.000347] (bdi_agent_pkg) JobQueued: {'identifier': 'bdi_agent_pkg', 'dependencies': OrderedDict()}
+[0.000404] (hexapod_pkg) JobQueued: {'identifier': 'hexapod_pkg', 'dependencies': OrderedDict()}
+[0.000671] (bdi_agent_pkg) JobStarted: {'identifier': 'bdi_agent_pkg'}
+[0.010730] (hexapod_pkg) JobStarted: {'identifier': 'hexapod_pkg'}
+[0.099731] (-) TimerEvent: {}
+[0.200022] (-) TimerEvent: {}
+[0.300286] (-) TimerEvent: {}
+[0.319689] (hexapod_pkg) JobProgress: {'identifier': 'hexapod_pkg', 'progress': 'cmake'}
+[0.320264] (hexapod_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/karthi/ros2_ws/src/hexapod_pkg', '-DCMAKE_INSTALL_PREFIX=/home/karthi/ros2_ws/install/hexapod_pkg'], 'cwd': '/home/karthi/ros2_ws/build/hexapod_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'karthi', 'SSH_CLIENT': '192.168.68.116 37528 22', 'LC_TIME': 'en_AU.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karthi', 'OLDPWD': '/home/karthi', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_AU.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karthi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '251', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_AU.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_AU.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/tmp/ssh-xeoRmQTba4/agent.68187', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_AU.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_AU.UTF-8', 'LC_IDENTIFICATION': 'en_AU.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/karthi/ros2_ws/build/hexapod_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.116 37528 192.168.68.115 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_AU.UTF-8', 'LC_PAPER': 'en_AU.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.400405] (-) TimerEvent: {}
+[0.458057] (hexapod_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.500509] (-) TimerEvent: {}
+[0.561649] (hexapod_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.588349] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.600622] (-) TimerEvent: {}
+[0.700967] (-) TimerEvent: {}
+[0.762893] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.776721] (hexapod_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.777086] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.777665] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.792857] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.801060] (-) TimerEvent: {}
+[0.901387] (-) TimerEvent: {}
+[0.972861] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.986857] (hexapod_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.987266] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.987937] (hexapod_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.994527] (hexapod_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.001463] (-) TimerEvent: {}
+[1.101768] (-) TimerEvent: {}
+[1.193581] (bdi_agent_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/bdi_agent_pkg', 'build', '--build-base', '/home/karthi/ros2_ws/build/bdi_agent_pkg/build', 'install', '--record', '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/karthi/ros2_ws/bdi_agent_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'karthi', 'SSH_CLIENT': '192.168.68.116 37528 22', 'LC_TIME': 'en_AU.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karthi', 'OLDPWD': '/home/karthi', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_AU.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karthi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '251', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_AU.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_AU.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/tmp/ssh-xeoRmQTba4/agent.68187', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_AU.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_AU.UTF-8', 'LC_IDENTIFICATION': 'en_AU.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/karthi/ros2_ws/build/bdi_agent_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.116 37528 192.168.68.115 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_AU.UTF-8', 'LC_PAPER': 'en_AU.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.201876] (-) TimerEvent: {}
+[1.243931] (hexapod_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.301996] (-) TimerEvent: {}
+[1.402364] (-) TimerEvent: {}
+[1.445589] (hexapod_pkg) StdoutLine: {'line': b'-- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[1.450346] (hexapod_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[1.502449] (-) TimerEvent: {}
+[1.523098] (hexapod_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.550267] (hexapod_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.562684] (bdi_agent_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[1.563218] (bdi_agent_pkg) StdoutLine: {'line': b'creating ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info\n'}
+[1.580580] (hexapod_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.587459] (bdi_agent_pkg) StdoutLine: {'line': b'writing ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/PKG-INFO\n'}
+[1.587872] (bdi_agent_pkg) StdoutLine: {'line': b'writing dependency_links to ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/dependency_links.txt\n'}
+[1.588127] (bdi_agent_pkg) StdoutLine: {'line': b'writing requirements to ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/requires.txt\n'}
+[1.588245] (bdi_agent_pkg) StdoutLine: {'line': b'writing top-level names to ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/top_level.txt\n'}
+[1.588413] (bdi_agent_pkg) StdoutLine: {'line': b"writing manifest file '../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'\n"}
+[1.602520] (-) TimerEvent: {}
+[1.614046] (hexapod_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.638614] (bdi_agent_pkg) StdoutLine: {'line': b"reading manifest file '../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'\n"}
+[1.639506] (bdi_agent_pkg) StdoutLine: {'line': b"writing manifest file '../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'\n"}
+[1.639728] (bdi_agent_pkg) StdoutLine: {'line': b'running build\n'}
+[1.639854] (bdi_agent_pkg) StdoutLine: {'line': b'running build_py\n'}
+[1.640021] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/build/bdi_agent_pkg/build\n'}
+[1.640137] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib\n'}
+[1.640251] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg\n'}
+[1.640359] (bdi_agent_pkg) StdoutLine: {'line': b'copying bdi_agent_pkg/__init__.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg\n'}
+[1.640659] (bdi_agent_pkg) StdoutLine: {'line': b'running install\n'}
+[1.650269] (bdi_agent_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[1.668618] (hexapod_pkg) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.675331] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg\n'}
+[1.675527] (bdi_agent_pkg) StdoutLine: {'line': b'copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/__init__.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg\n'}
+[1.676293] (bdi_agent_pkg) StdoutLine: {'line': b'byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[1.676674] (bdi_agent_pkg) StdoutLine: {'line': b'running install_data\n'}
+[1.676812] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/install/bdi_agent_pkg/share/ament_index\n'}
+[1.676917] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/install/bdi_agent_pkg/share/ament_index/resource_index\n'}
+[1.677023] (bdi_agent_pkg) StdoutLine: {'line': b'creating /home/karthi/ros2_ws/install/bdi_agent_pkg/share/ament_index/resource_index/packages\n'}
+[1.677129] (bdi_agent_pkg) StdoutLine: {'line': b'copying resource/bdi_agent_pkg -> /home/karthi/ros2_ws/install/bdi_agent_pkg/share/ament_index/resource_index/packages\n'}
+[1.677246] (bdi_agent_pkg) StdoutLine: {'line': b'copying package.xml -> /home/karthi/ros2_ws/install/bdi_agent_pkg/share/bdi_agent_pkg\n'}
+[1.677387] (bdi_agent_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.702619] (-) TimerEvent: {}
+[1.704876] (bdi_agent_pkg) StdoutLine: {'line': b'Copying ../build/bdi_agent_pkg/bdi_agent_pkg.egg-info to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info\n'}
+[1.706031] (bdi_agent_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[1.802715] (-) TimerEvent: {}
+[1.892043] (bdi_agent_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log'\n"}
+[1.902863] (-) TimerEvent: {}
+[1.931601] (hexapod_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.984356] (bdi_agent_pkg) CommandEnded: {'returncode': 0}
+[1.995363] (bdi_agent_pkg) JobEnded: {'identifier': 'bdi_agent_pkg', 'rc': 0}
+[2.002935] (-) TimerEvent: {}
+[2.103187] (-) TimerEvent: {}
+[2.131926] (hexapod_pkg) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.154723] (hexapod_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.154889] (hexapod_pkg) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[2.158346] (hexapod_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.160583] (hexapod_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.172763] (hexapod_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.175142] (hexapod_pkg) StdoutLine: {'line': b'-- Configuring done (1.8s)\n'}
+[2.182094] (hexapod_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.185735] (hexapod_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/karthi/ros2_ws/build/hexapod_pkg\n'}
+[2.196437] (hexapod_pkg) CommandEnded: {'returncode': 0}
+[2.197082] (hexapod_pkg) JobProgress: {'identifier': 'hexapod_pkg', 'progress': 'build'}
+[2.197785] (hexapod_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/karthi/ros2_ws/build/hexapod_pkg', '--', '-j4', '-l4'], 'cwd': '/home/karthi/ros2_ws/build/hexapod_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'karthi', 'SSH_CLIENT': '192.168.68.116 37528 22', 'LC_TIME': 'en_AU.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karthi', 'OLDPWD': '/home/karthi', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_AU.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karthi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '251', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_AU.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_AU.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/tmp/ssh-xeoRmQTba4/agent.68187', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_AU.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_AU.UTF-8', 'LC_IDENTIFICATION': 'en_AU.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/karthi/ros2_ws/build/hexapod_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.116 37528 192.168.68.115 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_AU.UTF-8', 'LC_PAPER': 'en_AU.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.203254] (-) TimerEvent: {}
+[2.303525] (-) TimerEvent: {}
+[2.316900] (hexapod_pkg) StdoutLine: {'line': b'Built target ament_cmake_python_copy_hexapod_pkg\n'}
+[2.403621] (-) TimerEvent: {}
+[2.503911] (-) TimerEvent: {}
+[2.603900] (hexapod_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.604110] (-) TimerEvent: {}
+[2.604976] (hexapod_pkg) StdoutLine: {'line': b'creating hexapod_pkg.egg-info\n'}
+[2.629600] (hexapod_pkg) StdoutLine: {'line': b'writing hexapod_pkg.egg-info/PKG-INFO\n'}
+[2.629896] (hexapod_pkg) StdoutLine: {'line': b'writing dependency_links to hexapod_pkg.egg-info/dependency_links.txt\n'}
+[2.630096] (hexapod_pkg) StdoutLine: {'line': b'writing top-level names to hexapod_pkg.egg-info/top_level.txt\n'}
+[2.630247] (hexapod_pkg) StdoutLine: {'line': b"writing manifest file 'hexapod_pkg.egg-info/SOURCES.txt'\n"}
+[2.701540] (hexapod_pkg) StdoutLine: {'line': b"reading manifest file 'hexapod_pkg.egg-info/SOURCES.txt'\n"}
+[2.702184] (hexapod_pkg) StdoutLine: {'line': b"writing manifest file 'hexapod_pkg.egg-info/SOURCES.txt'\n"}
+[2.704215] (-) TimerEvent: {}
+[2.765906] (hexapod_pkg) StdoutLine: {'line': b'Built target ament_cmake_python_build_hexapod_pkg_egg\n'}
+[2.787689] (hexapod_pkg) CommandEnded: {'returncode': 0}
+[2.788469] (hexapod_pkg) JobProgress: {'identifier': 'hexapod_pkg', 'progress': 'install'}
+[2.804306] (-) TimerEvent: {}
+[2.806801] (hexapod_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/karthi/ros2_ws/build/hexapod_pkg'], 'cwd': '/home/karthi/ros2_ws/build/hexapod_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'karthi', 'SSH_CLIENT': '192.168.68.116 37528 22', 'LC_TIME': 'en_AU.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karthi', 'OLDPWD': '/home/karthi', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'en_AU.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karthi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '251', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'en_AU.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_AU.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/tmp/ssh-xeoRmQTba4/agent.68187', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_AU.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_AU.UTF-8', 'LC_IDENTIFICATION': 'en_AU.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/karthi/ros2_ws/build/hexapod_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.116 37528 192.168.68.115 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_AU.UTF-8', 'LC_PAPER': 'en_AU.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.822903] (hexapod_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.823161] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/pythonpath.sh\n'}
+[2.823346] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/pythonpath.dsv\n'}
+[2.823512] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info\n'}
+[2.823687] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[2.823826] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[2.823950] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[2.824066] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[2.824233] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg\n'}
+[2.824331] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes\n'}
+[2.824438] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/master_monitor.py\n'}
+[2.824579] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/README.txt\n'}
+[2.824705] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes\n'}
+[2.824803] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/balance_controller.py\n'}
+[2.824930] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/README.txt\n'}
+[2.825056] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes\n'}
+[2.825173] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py\n'}
+[2.825272] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py\n'}
+[2.825434] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/test_pose_robot.py\n'}
+[2.825563] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/README.txt\n'}
+[2.825702] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/__init__.py\n'}
+[2.825808] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes\n'}
+[2.825904] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py\n'}
+[2.826037] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py\n'}
+[2.826185] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/README.txt\n'}
+[2.826316] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/follower_navigation_node.py\n'}
+[2.826701] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes\n'}
+[2.826809] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/README.txt\n'}
+[2.826924] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/hand_gesture_node.py\n'}
+[2.827053] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes\n'}
+[2.827151] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_gps.py\n'}
+[2.827283] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_heading.py\n'}
+[2.827457] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ir_node.py\n'}
+[2.827592] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py\n'}
+[2.827719] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_imu.py\n'}
+[2.827841] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py\n'}
+[2.827967] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/command_listener_node.py\n'}
+[2.828091] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_gps_node.py\n'}
+[2.828219] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/README.txt\n'}
+[2.828359] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py\n'}
+[2.828489] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils\n'}
+[2.828588] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/__init__.py\n'}
+[2.828701] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU\n'}
+[2.828798] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py\n'}
+[2.828950] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py\n'}
+[2.829079] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py\n'}
+[2.829207] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py\n'}
+[2.829333] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py\n'}
+[2.829496] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py\n'}
+[2.829640] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py\n'}
+[2.829791] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/README\n'}
+[2.829924] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py\n'}
+[2.830059] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py\n'}
+[2.830191] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py\n'}
+[2.830330] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/config_topics_and_parameters.py\n'}
+[2.830484] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes\n'}
+[2.830606] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py\n'}
+[2.830739] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py\n'}
+[2.830872] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py\n'}
+[2.830999] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/README.txt\n'}
+[2.831134] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py\n'}
+[2.831268] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py\n'}
+[2.831403] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes\n'}
+[2.831516] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py\n'}
+[2.831635] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/README.txt\n'}
+[2.831770] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py\n'}
+[2.831892] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes\n'}
+[2.831990] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py\n'}
+[2.832124] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/README.txt\n'}
+[2.832253] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes\n'}
+[2.832353] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py\n'}
+[2.832482] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_cmd_talker.py\n'}
+[2.832619] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/README.txt\n'}
+[2.832749] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py\n'}
+[2.832871] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes\n'}
+[2.832966] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/README.txt\n'}
+[2.833094] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/web_camera_node.py\n'}
+[2.833218] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes\n'}
+[2.833320] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py\n'}
+[2.833462] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py\n'}
+[2.833600] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/README.txt\n'}
+[2.833733] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py\n'}
+[2.904404] (-) TimerEvent: {}
+[2.941451] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg'...\n"}
+[2.941707] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/__init__.py'...\n"}
+[2.941825] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes'...\n"}
+[2.941913] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/auto_balance_nodes/balance_controller.py'...\n"}
+[2.941994] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes'...\n"}
+[2.942071] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/camera_nodes/web_camera_node.py'...\n"}
+[2.942147] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/config_topics_and_parameters.py'...\n"}
+[2.942223] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes'...\n"}
+[2.942297] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_cmd_talker.py'...\n"}
+[2.942391] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py'...\n"}
+[2.942515] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py'...\n"}
+[2.942591] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes'...\n"}
+[2.942665] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py'...\n"}
+[2.942738] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py'...\n"}
+[2.942812] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/gazebo_nodes/test_pose_robot.py'...\n"}
+[2.942884] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes'...\n"}
+[2.942962] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py'...\n"}
+[2.943038] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py'...\n"}
+[2.943110] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py'...\n"}
+[2.943183] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py'...\n"}
+[2.943254] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py'...\n"}
+[2.943326] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes'...\n"}
+[2.943424] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py'...\n"}
+[2.943517] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py'...\n"}
+[2.943594] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py'...\n"}
+[2.943667] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes'...\n"}
+[2.943768] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/master_nodes/master_monitor.py'...\n"}
+[2.943843] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes'...\n"}
+[2.943916] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/follower_navigation_node.py'...\n"}
+[2.943996] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py'...\n"}
+[2.944070] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py'...\n"}
+[2.944153] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes'...\n"}
+[2.944229] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/command_listener_node.py'...\n"}
+[2.944305] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_gps.py'...\n"}
+[2.944378] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_heading.py'...\n"}
+[2.944479] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_imu.py'...\n"}
+[2.944557] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py'...\n"}
+[2.944637] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py'...\n"}
+[2.944710] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_gps_node.py'...\n"}
+[2.944787] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ir_node.py'...\n"}
+[2.944863] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py'...\n"}
+[2.944936] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils'...\n"}
+[2.945009] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU'...\n"}
+[2.945081] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py'...\n"}
+[2.945153] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py'...\n"}
+[2.945224] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py'...\n"}
+[2.945295] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py'...\n"}
+[2.945367] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py'...\n"}
+[2.945465] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py'...\n"}
+[2.945539] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py'...\n"}
+[2.945611] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py'...\n"}
+[2.945682] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py'...\n"}
+[2.945754] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py'...\n"}
+[2.945843] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/read_sensors_nodes/utils/__init__.py'...\n"}
+[2.945916] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes'...\n"}
+[2.945988] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py'...\n"}
+[2.946073] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes'...\n"}
+[2.946145] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/social_robot_nodes/hand_gesture_node.py'...\n"}
+[2.946216] (hexapod_pkg) StdoutLine: {'line': b"Listing '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes'...\n"}
+[2.946288] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py'...\n"}
+[2.946363] (hexapod_pkg) StdoutLine: {'line': b"Compiling '/home/karthi/ros2_ws/install/hexapod_pkg/lib/python3.12/site-packages/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py'...\n"}
+[2.953285] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config\n'}
+[2.953518] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/my_hexapod_controllers.yaml\n'}
+[2.953639] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/gaz_ros2_ctl_use_sim.yaml\n'}
+[2.953746] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/gz_bridge.yaml\n'}
+[2.953848] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/config/empty.yaml\n'}
+[2.953943] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod\n'}
+[2.954054] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/hexapod_robot_gazebo.xacro\n'}
+[2.954182] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ultrasonic_hexapod.xacro\n'}
+[2.954303] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ros2_hexapod_control.xacro\n'}
+[2.954444] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/imu_hexapod.xacro\n'}
+[2.954565] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/base_uttu.gazebo.xacro\n'}
+[2.954686] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/lidar_hexapod.xacro\n'}
+[2.954807] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/magnetometer_hexapod.xacro\n'}
+[2.954926] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/legs_uttu.gazebo.xacro\n'}
+[2.955046] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/camera_hexapod.xacro\n'}
+[2.955168] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/legs_uttu.urdf.xacro\n'}
+[2.955305] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/gps_hexapod.xacro\n'}
+[2.955433] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/holder_pi_hexapod.xacro\n'}
+[2.955556] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ir_right_distance_sensor_hexapod.xacro\n'}
+[2.955673] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/base_uttu.urdf.xacro\n'}
+[2.955791] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/hexapod_robot.urdf.xacro\n'}
+[2.955915] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/description_hexapod/ir_left_distance_sensor_hexapod.xacro\n'}
+[2.956035] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch\n'}
+[2.956128] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/navigation_to_target_real.launch.py\n'}
+[2.956252] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/social_robot_real.launch.py\n'}
+[2.956371] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/sensors_compute_real.launch.py\n'}
+[2.956504] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/__init__.py\n'}
+[2.956613] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/dds_comunication.launch.py\n'}
+[2.956731] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/follower_real.launch.py\n'}
+[2.956852] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/swarm_follower_real.launch.py\n'}
+[2.956982] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch/README.txt\n'}
+[2.957125] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds\n'}
+[2.957221] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/navigation_with_box_world.world\n'}
+[2.957358] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/swarm_space.world\n'}
+[2.957495] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/ball_tracker_world.world\n'}
+[2.957619] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/empty.world\n'}
+[2.957738] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/worlds/README.txt\n'}
+[2.957854] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes\n'}
+[2.957942] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_l_coll.STL\n'}
+[2.958098] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_r.STL\n'}
+[2.960889] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/holder_pi_uttu.STL\n'}
+[2.963110] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/tibia_l.STL\n'}
+[2.965994] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_l.STL\n'}
+[2.969272] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/connect_coll.STL\n'}
+[2.969544] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/body.STL\n'}
+[2.977633] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/body_coll.STL\n'}
+[2.977793] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/connect.STL\n'}
+[2.979311] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_r.STL\n'}
+[2.982566] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/meshes/thigh_l_coll.STL\n'}
+[2.982781] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models\n'}
+[2.982900] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/__init__.py\n'}
+[2.983015] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/hand_landmarker.task\n'}
+[2.995088] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/pelotitas.pt\n'}
+[3.004465] (-) TimerEvent: {}
+[3.026156] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/cubitos.pt\n'}
+[3.058743] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/models/README.txt\n'}
+[3.058931] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim\n'}
+[3.059040] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/social_robot_sim.launch.py\n'}
+[3.059140] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/sensors_compute_sim.launch.py\n'}
+[3.059264] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/__init__.py\n'}
+[3.059374] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/follower_sim.launch.py\n'}
+[3.059511] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/rsp.launch.py\n'}
+[3.059628] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/swarm_follower_sim.launch.py\n'}
+[3.059758] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/README.txt\n'}
+[3.059897] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/navigation_to_target_sim.launch.py\n'}
+[3.060017] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_sim/gazebo_hexapod_sim.launch.py\n'}
+[3.060141] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi\n'}
+[3.060249] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/__init__.py\n'}
+[3.060365] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/README.txt\n'}
+[3.060519] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/launch_pi/read_sensors_rasberrypi.launch.py\n'}
+[3.060643] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg\n'}
+[3.060742] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes\n'}
+[3.060839] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes/master_monitor.py\n'}
+[3.060956] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/master_nodes/README.txt\n'}
+[3.061077] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes\n'}
+[3.061176] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes/balance_controller.py\n'}
+[3.061300] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/auto_balance_nodes/README.txt\n'}
+[3.061428] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes\n'}
+[3.061535] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/gz_ir_emulator.py\n'}
+[3.061649] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/gz_hexapod_low_level_control.py\n'}
+[3.061798] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/test_pose_robot.py\n'}
+[3.061916] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/gazebo_nodes/README.txt\n'}
+[3.062051] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/__init__.py\n'}
+[3.062155] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes\n'}
+[3.062251] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/swarm_navigation_with_obstacle_avoidance.py\n'}
+[3.062379] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/target_navigation_with_obstacle_avoidance.py\n'}
+[3.062527] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/README.txt\n'}
+[3.062653] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/navigation_nodes/follower_navigation_node.py\n'}
+[3.062770] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes\n'}
+[3.062867] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes/README.txt\n'}
+[3.062985] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/social_robot_nodes/hand_gesture_node.py\n'}
+[3.063109] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes\n'}
+[3.063200] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_gps.py\n'}
+[3.063330] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_heading.py\n'}
+[3.063465] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_ir_node.py\n'}
+[3.063586] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_ultrasonic_node.py\n'}
+[3.063702] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_imu.py\n'}
+[3.063820] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/phone_read_magnetometer.py\n'}
+[3.063938] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/command_listener_node.py\n'}
+[3.064072] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_gps_node.py\n'}
+[3.064197] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/README.txt\n'}
+[3.064331] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/read_BerryImu_node.py\n'}
+[3.064459] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils\n'}
+[3.064565] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__init__.py\n'}
+[3.064665] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU\n'}
+[3.064758] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/IMU.py\n'}
+[3.064909] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/calibrateBerryIMU.py\n'}
+[3.065033] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSV320X.py\n'}
+[3.065157] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__init__.py\n'}
+[3.065266] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/berryIMU.py\n'}
+[3.065407] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/testIMU.py\n'}
+[3.065551] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS0.py\n'}
+[3.065677] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/README\n'}
+[3.065799] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM9DS1.py\n'}
+[3.065920] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LIS3MDL.py\n'}
+[3.066037] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__\n'}
+[3.066130] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__/__init__.cpython-312.pyc\n'}
+[3.066260] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/__pycache__/testIMU.cpython-312.pyc\n'}
+[3.066388] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/BerryIMU/LSM6DSL.py\n'}
+[3.066515] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__pycache__\n'}
+[3.066613] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/read_sensors_nodes/utils/__pycache__/__init__.cpython-312.pyc\n'}
+[3.066743] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/config_topics_and_parameters.py\n'}
+[3.066874] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes\n'}
+[3.066969] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/cube_viewer_classic_vision.py\n'}
+[3.067081] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_swarm.py\n'}
+[3.067207] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/clasic_vision_calibratiom.py\n'}
+[3.067328] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/README.txt\n'}
+[3.067479] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/cube_viewer_yolo.py\n'}
+[3.067607] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/image_recognition_nodes/ball_viewer_yolo_follower.py\n'}
+[3.067726] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes\n'}
+[3.067821] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/teleop_hexapod_real.py\n'}
+[3.067932] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/README.txt\n'}
+[3.068059] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/teleop_nodes/teleop_hexapod_sim.py\n'}
+[3.068173] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes\n'}
+[3.068267] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes/compute_ultrasonic_ranges.py\n'}
+[3.068377] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/sensors_interfaces_nodes/README.txt\n'}
+[3.068506] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes\n'}
+[3.068598] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_sensors_fast_listener.py\n'}
+[3.068719] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_cmd_talker.py\n'}
+[3.068843] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/README.txt\n'}
+[3.068964] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/dds_nodes/dds_sensors_reliable_listener.py\n'}
+[3.069082] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes\n'}
+[3.069172] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes/README.txt\n'}
+[3.069285] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/camera_nodes/web_camera_node.py\n'}
+[3.069404] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes\n'}
+[3.069503] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_estimate_xy.py\n'}
+[3.069624] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_heading.py\n'}
+[3.069748] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/README.txt\n'}
+[3.069875] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/hexapod_pkg/localization_and_orientation_nodes/compute_gps_to_local_xy.py\n'}
+[3.070192] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_cmd_talker.py\n'}
+[3.070358] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_sensors_fast_listener.py\n'}
+[3.070515] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/dds_sensors_reliable_listener.py\n'}
+[3.070634] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/gz_ir_emulator.py\n'}
+[3.070754] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/gz_hexapod_low_level_control.py\n'}
+[3.070899] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_gps_to_local_xy.py\n'}
+[3.071019] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_heading.py\n'}
+[3.071140] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_estimate_xy.py\n'}
+[3.071262] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/compute_ultrasonic_ranges.py\n'}
+[3.071379] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/master_monitor.py\n'}
+[3.071515] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/web_camera_node.py\n'}
+[3.071633] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/cube_viewer_classic_vision.py\n'}
+[3.071753] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/cube_viewer_yolo.py\n'}
+[3.071876] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/ball_viewer_yolo_follower.py\n'}
+[3.072003] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/ball_viewer_yolo_swarm.py\n'}
+[3.072129] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/teleop_hexapod_sim.py\n'}
+[3.072244] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/teleop_hexapod_real.py\n'}
+[3.072364] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/target_navigation_with_obstacle_avoidance.py\n'}
+[3.072509] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/follower_navigation_node.py\n'}
+[3.072630] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/swarm_navigation_with_obstacle_avoidance.py\n'}
+[3.072755] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/hand_gesture_node.py\n'}
+[3.072881] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/config_topics_and_parameters.py\n'}
+[3.073015] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/command_listener_node.py\n'}
+[3.073135] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_gps.py\n'}
+[3.073258] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_imu.py\n'}
+[3.073376] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_magnetometer.py\n'}
+[3.073504] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/phone_read_heading.py\n'}
+[3.073627] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_gps_node.py\n'}
+[3.073752] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_BerryImu_node.py\n'}
+[3.073872] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_ir_node.py\n'}
+[3.073989] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/read_ultrasonic_node.py\n'}
+[3.074108] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/lib/hexapod_pkg/balance_controller.py\n'}
+[3.074453] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/package_run_dependencies/hexapod_pkg\n'}
+[3.074697] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/parent_prefix_path/hexapod_pkg\n'}
+[3.074896] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/ament_prefix_path.sh\n'}
+[3.075063] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/ament_prefix_path.dsv\n'}
+[3.075229] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/path.sh\n'}
+[3.075390] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/environment/path.dsv\n'}
+[3.075609] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.bash\n'}
+[3.075770] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.sh\n'}
+[3.075946] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.zsh\n'}
+[3.076106] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/local_setup.dsv\n'}
+[3.076261] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/package.dsv\n'}
+[3.076483] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/ament_index/resource_index/packages/hexapod_pkg\n'}
+[3.076687] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/cmake/hexapod_pkgConfig.cmake\n'}
+[3.076817] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/cmake/hexapod_pkgConfig-version.cmake\n'}
+[3.076973] (hexapod_pkg) StdoutLine: {'line': b'-- Installing: /home/karthi/ros2_ws/install/hexapod_pkg/share/hexapod_pkg/package.xml\n'}
+[3.080179] (hexapod_pkg) CommandEnded: {'returncode': 0}
+[3.100022] (hexapod_pkg) JobEnded: {'identifier': 'hexapod_pkg', 'rc': 0}
+[3.100972] (-) EventReactorShutdown: {}

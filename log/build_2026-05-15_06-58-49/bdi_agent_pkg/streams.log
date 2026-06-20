@@ -1,0 +1,32 @@
+[1.172s] Invoking command in '/home/karthi/ros2_ws/src/bdi_agent_pkg': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data
+[1.535s] running egg_info
+[1.561s] writing ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/PKG-INFO
+[1.561s] writing dependency_links to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/dependency_links.txt
+[1.562s] writing entry points to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/entry_points.txt
+[1.562s] writing requirements to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/requires.txt
+[1.563s] writing top-level names to ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/top_level.txt
+[1.616s] reading manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[1.618s] writing manifest file '../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info/SOURCES.txt'
+[1.618s] running build
+[1.618s] running build_py
+[1.619s] copying bdi_agent_pkg/reactive_agent.py -> /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg
+[1.619s] running install
+[1.628s] running install_lib
+[1.654s] copying /home/karthi/ros2_ws/build/bdi_agent_pkg/build/lib/bdi_agent_pkg/reactive_agent.py -> /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg
+[1.656s] byte-compiling /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg/reactive_agent.py to reactive_agent.cpython-312.pyc
+[1.658s] running install_data
+[1.658s] running install_egg_info
+[1.686s] removing '/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.686s] Copying ../../build/bdi_agent_pkg/bdi_agent_pkg.egg-info to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages/bdi_agent_pkg-0.0.0-py3.12.egg-info
+[1.688s] running install_scripts
+[1.887s] Installing bdi_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.887s] Installing freenove_muscle script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.889s] Installing motion_controller script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.889s] Installing reactive_agent script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.890s] Installing simulation_reactive_agent script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.892s] Installing teleop_cmd_vel script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.893s] Installing teleop_keyboard script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.894s] Installing test_hardware script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.895s] Installing ultrasonic_node script to /home/karthi/ros2_ws/install/bdi_agent_pkg/lib/bdi_agent_pkg
+[1.897s] writing list of installed files to '/home/karthi/ros2_ws/build/bdi_agent_pkg/install.log'
+[1.975s] Invoked command in '/home/karthi/ros2_ws/src/bdi_agent_pkg' returned '0': PYTHONPATH=/home/karthi/ros2_ws/build/bdi_agent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karthi/ros2_ws/install/bdi_agent_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bdi_agent_pkg build --build-base /home/karthi/ros2_ws/build/bdi_agent_pkg/build install --record /home/karthi/ros2_ws/build/bdi_agent_pkg/install.log --single-version-externally-managed install_data
